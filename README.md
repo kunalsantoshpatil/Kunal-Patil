@@ -1,4 +1,5 @@
 # Hi, I'm Kunal Patil 👋
+ytkunalpatil@gmail.com
 
 ### QA Automation Engineer | Selenium | Playwright | API Testing | Performance Testing
 
