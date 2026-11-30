@@ -88,6 +88,6 @@ Looking for opportunities as a QA Engineer, Software Test Engineer or QA Automat
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/kunalsantoshpatil
-- LinkedIn: Add your LinkedIn profile URL here
+- LinkedIn: 
 
 ⭐ Thank you for visiting my profile!
